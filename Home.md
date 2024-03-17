@@ -30,6 +30,10 @@ Welcome to the 7376212IT210 wiki!
 10)running end points in postman
 ![image](https://github.com/ramanakhrishnan-it21/7376212IT210/assets/95203367/03f255e7-2577-40b1-83d2-a96c5c30ab2d)
 
+11)images was built successfully in docker
+![image](https://github.com/ramanakhrishnan-it21/7376212IT210/assets/95203367/359564ce-7de3-45ab-a7fc-9daee2daf4b4)
+
+
 
 
 
