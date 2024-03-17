@@ -14,6 +14,11 @@ Welcome to the 7376212IT210 wiki!
 5)installed golang in official website.
 ![image](https://github.com/ramanakhrishnan-it21/7376212IT210/assets/95203367/814a7f88-1edd-4191-85d6-dc1f0d65b425)
 
+6)installed docker dektop.
+![image](https://github.com/ramanakhrishnan-it21/7376212IT210/assets/95203367/ff3b1205-5036-4b31-b8e8-12ec5a738874)
+![image](https://github.com/ramanakhrishnan-it21/7376212IT210/assets/95203367/a3a84db5-0f10-4aae-8760-6e7a1b28cd0a)
+
+
 
 
 
