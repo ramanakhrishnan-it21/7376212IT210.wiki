@@ -39,6 +39,10 @@ Welcome to the 7376212IT210 wiki!
 13)docker pushed successfully
 ![image](https://github.com/ramanakhrishnan-it21/7376212IT210/assets/95203367/ece36c81-278c-42b5-9590-fea769deae94)
 
+14)gitpushed successfully
+![image](https://github.com/ramanakhrishnan-it21/7376212IT210/assets/95203367/f8fbd493-2941-48c3-8e31-b980f3715d2f)
+
+
 
 
 
