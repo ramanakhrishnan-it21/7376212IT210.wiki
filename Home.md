@@ -1,6 +1,22 @@
 Welcome to the 7376212IT210 wiki!
 1) installed vs code
-2)installed golang extension in vscode
-3)i have created a repository in github with name of my roll no.
-![image](https://github.com/ramanakhrishnan-it21/7376212IT210/assets/95203367/0bd6651a-500a-44bd-af3d-f4f4eb36ea34)
+![image](https://github.com/ramanakhrishnan-it21/7376212IT210/assets/95203367/b2dd53ca-5c5b-4929-857a-b501262e6068)
+
+2)installed docker extension in vscode.
+![image](https://github.com/ramanakhrishnan-it21/7376212IT210/assets/95203367/cc62b6f0-d2e2-43d1-9125-d9576ae87386)
+
+3)installed postman api in web.
+![image](https://github.com/ramanakhrishnan-it21/7376212IT210/assets/95203367/e2634771-b4e0-4f56-8b5a-417f0b71133c)
+
+4)i have created a repository in github with name of my roll no.
+![image](https://github.com/ramanakhrishnan-it21/7376212IT210/assets/95203367/678e9892-1a53-44d5-8769-991bda5d8836)
+
+5)installed golang in official website.
+![image](https://github.com/ramanakhrishnan-it21/7376212IT210/assets/95203367/814a7f88-1edd-4191-85d6-dc1f0d65b425)
+
+
+
+
+
+
  
