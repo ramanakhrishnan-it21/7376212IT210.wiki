@@ -27,6 +27,10 @@ Welcome to the 7376212IT210 wiki!
 9)running end points in server
 ![image](https://github.com/ramanakhrishnan-it21/7376212IT210/assets/95203367/8af41b5d-efc4-43ee-888f-89166988b7fb)
 
+10)running end points in postman
+![image](https://github.com/ramanakhrishnan-it21/7376212IT210/assets/95203367/03f255e7-2577-40b1-83d2-a96c5c30ab2d)
+
+
 
 
 
