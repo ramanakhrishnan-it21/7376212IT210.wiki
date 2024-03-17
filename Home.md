@@ -20,7 +20,8 @@ Welcome to the 7376212IT210 wiki!
 
 7)creating a file to run in go.
 ![image](https://github.com/ramanakhrishnan-it21/7376212IT210/assets/95203367/297567e5-3470-4d05-9cf3-b28ea604a732)
-8)
+
+8)run simple rest api in browser
 ![image](https://github.com/ramanakhrishnan-it21/7376212IT210/assets/95203367/f723b8a6-fc91-442a-b016-8d184fe1ae87)
 
 9)running end points in server
