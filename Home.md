@@ -42,6 +42,10 @@ Welcome to the 7376212IT210 wiki!
 14)gitpushed successfully
 ![image](https://github.com/ramanakhrishnan-it21/7376212IT210/assets/95203367/f8fbd493-2941-48c3-8e31-b980f3715d2f)
 
+15)git pushed commands and repository
+![image](https://github.com/ramanakhrishnan-it21/7376212IT210/assets/95203367/057f9b14-6617-43d2-9b42-367b850eaf13)
+
+
 
 
 
