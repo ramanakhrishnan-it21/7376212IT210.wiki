@@ -19,7 +19,14 @@ Welcome to the 7376212IT210 wiki!
 ![image](https://github.com/ramanakhrishnan-it21/7376212IT210/assets/95203367/a3a84db5-0f10-4aae-8760-6e7a1b28cd0a)
 
 7)creating a file to run in go.
-8)import fmd
+![image](https://github.com/ramanakhrishnan-it21/7376212IT210/assets/95203367/297567e5-3470-4d05-9cf3-b28ea604a732)
+8)
+![image](https://github.com/ramanakhrishnan-it21/7376212IT210/assets/95203367/f723b8a6-fc91-442a-b016-8d184fe1ae87)
+
+9)running end points in server
+![image](https://github.com/ramanakhrishnan-it21/7376212IT210/assets/95203367/8af41b5d-efc4-43ee-888f-89166988b7fb)
+
+
 
 
 
