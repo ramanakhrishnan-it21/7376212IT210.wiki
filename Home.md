@@ -33,6 +33,10 @@ Welcome to the 7376212IT210 wiki!
 11)images was built successfully in docker
 ![image](https://github.com/ramanakhrishnan-it21/7376212IT210/assets/95203367/359564ce-7de3-45ab-a7fc-9daee2daf4b4)
 
+12)
+![image](https://github.com/ramanakhrishnan-it21/7376212IT210/assets/95203367/b52bcf14-acde-4daf-82f1-36c46768db33)
+
+
 
 
 
