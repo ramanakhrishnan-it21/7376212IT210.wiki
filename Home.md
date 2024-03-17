@@ -18,6 +18,9 @@ Welcome to the 7376212IT210 wiki!
 ![image](https://github.com/ramanakhrishnan-it21/7376212IT210/assets/95203367/ff3b1205-5036-4b31-b8e8-12ec5a738874)
 ![image](https://github.com/ramanakhrishnan-it21/7376212IT210/assets/95203367/a3a84db5-0f10-4aae-8760-6e7a1b28cd0a)
 
+7)creating a file to run in go.
+8)import fmd
+
 
 
 
